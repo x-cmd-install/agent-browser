@@ -1,0 +1,171 @@
+about:
+  description: "Browser automation CLI for AI agents"
+  license: Apache-2.0
+  homepage: https://agent-browser.dev
+  head: f5457ea
+  archived: false
+  latestVersion: "v0.45.0"
+  latestRelease: "v0.45.0"
+  latestPrerelease: ""
+  collectedAt: 2026-12-06T08:53:21Z
+timeline:
+  created: 2026-01-11
+  lastCommit: 2026-12-05
+  lastVersion: 2026-11-25
+  lastRelease: 2026-11-25
+  lastPrerelease: 
+popularity:
+  star: 55690
+  watcher: 110
+  fork: 3881
+  release: 124
+  contributor: 244
+  pullRequest: 1891
+  issue: 855
+language:
+  Rust: 9346579
+  TypeScript: 362190
+  JavaScript: 122279
+  HTML: 25545
+  Shell: 11622
+  Python: 11506
+  CSS: 5407
+totalBytes: 9885128
+recent:
+  last30d:
+    since: 2026-11-06
+    release: 4
+    mergedPR: 108
+    openPR: 144
+    closedIssue: 53
+    openIssue: 19
+    commit: 0
+  last60d:
+    since: 2026-10-07
+    release: 13
+    mergedPR: 242
+    openPR: 178
+    closedIssue: 109
+    openIssue: 36
+    commit: 0
+  last90d:
+    since: 2026-09-07
+    release: 18
+    mergedPR: 272
+    openPR: 215
+    closedIssue: 196
+    openIssue: 50
+    commit: 0
+  last180d:
+    since: 2026-06-09
+    release: 41
+    mergedPR: 361
+    openPR: 266
+    closedIssue: 290
+    openIssue: 74
+    commit: 0
+  last360d:
+    since: 2025-12-11
+    release: 100
+    mergedPR: 888
+    openPR: 340
+    closedIssue: 762
+    openIssue: 93
+    commit: 0
+  last720d:
+    since: 2024-12-16
+    release: 100
+    mergedPR: 888
+    openPR: 340
+    closedIssue: 762
+    openIssue: 93
+    commit: 935
+total:
+  release: 124
+  mergedPR: 888
+  openPR: 342
+  closedIssue: 762
+  openIssue: 93
+  commit: 935
+---
+path: /home/runner/.x-repo/github.com/vercel-labs/agent-browser
+collectedAt: 2026-12-06T08:53:32Z
+loc:
+  Rust:
+    code: 223587
+    comments: 4401
+    blanks: 17813
+    files: 163
+  Json:
+    code: 50231
+    comments: 0
+    blanks: 0
+    files: 43
+  Yaml:
+    code: 21950
+    comments: 12
+    blanks: 2504
+    files: 7
+  Tsx:
+    code: 16055
+    comments: 1114
+    blanks: 1472
+    files: 134
+  TypeScript:
+    code: 8098
+    comments: 796
+    blanks: 883
+    files: 143
+  JavaScript:
+    code: 5674
+    comments: 239
+    blanks: 425
+    files: 36
+  Css:
+    code: 2797
+    comments: 634
+    blanks: 349
+    files: 29
+  Html:
+    code: 232
+    comments: 0
+    blanks: 0
+    files: 18
+  Python:
+    code: 165
+    comments: 8
+    blanks: 10
+    files: 1
+  Sh:
+    code: 130
+    comments: 145
+    blanks: 51
+    files: 4
+  Toml:
+    code: 68
+    comments: 1
+    blanks: 11
+    files: 1
+  Svg:
+    code: 48
+    comments: 33
+    blanks: 0
+    files: 12
+  Markdown:
+    code: 0
+    comments: 4096
+    blanks: 2266
+    files: 50
+  Text:
+    code: 0
+    comments: 341
+    blanks: 108
+    files: 3
+total:
+  code: 330778
+  comments: 19010
+  blanks: 26233
+  files: 644
+---
+
+---
