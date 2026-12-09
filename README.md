@@ -14,11 +14,11 @@ x install agent-browser
 
 ## Code insight
 
-Total: **347,431** lines of code across **497** files in the top 5 languages.
+Total: **349,650** lines of code across **498** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 241,854 | 4,695 | 19,208 | 170 |
+| Rust | 244,073 | 4,765 | 19,311 | 171 |
 | Json | 50,360 | 0 | 0 | 43 |
 | Yaml | 21,950 | 12 | 2,504 | 7 |
 | Tsx | 16,055 | 1,114 | 1,472 | 134 |
@@ -38,22 +38,22 @@ Total: **347,431** lines of code across **497** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 55,846 · **Forks**: 3,888 · **Open issues**: 856 · **Contributors**: 247
+- **Stars**: 55,943 · **Forks**: 3,898 · **Open issues**: 857 · **Contributors**: 247
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 904 · **Open PRs**: 336 · **Closed issues**: 767 · **Open issues**: 89 · **Commits**: 951
+- **Releases**: 124 · **Merged PRs**: 906 · **Open PRs**: 352 · **Closed issues**: 768 · **Open issues**: 89 · **Commits**: 953
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 4 | 121 | 118 | 52 | 14 | 118 |
-| last60d | 2026-10-09 | 13 | 258 | 170 | 109 | 28 | 251 |
-| 90d | 2026-09-09 | 16 | 285 | 207 | 199 | 46 | 284 |
-| last180d | 2026-06-11 | 40 | 374 | 260 | 293 | 70 | 366 |
-| 360d | 2025-12-13 | 100 | 904 | 334 | 767 | 89 | 949 |
-| last720d | 2024-12-18 | 100 | 904 | 334 | 767 | 89 | 951 |
+| 30d | 2026-11-09 | 4 | 121 | 119 | 48 | 14 | 120 |
+| last60d | 2026-10-10 | 12 | 259 | 185 | 107 | 28 | 253 |
+| 90d | 2026-09-10 | 16 | 286 | 223 | 198 | 47 | 286 |
+| last180d | 2026-06-12 | 40 | 375 | 276 | 291 | 70 | 368 |
+| 360d | 2025-12-14 | 100 | 906 | 350 | 768 | 89 | 951 |
+| last720d | 2024-12-19 | 100 | 906 | 350 | 768 | 89 | 953 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:54:36Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:59:49Z._
