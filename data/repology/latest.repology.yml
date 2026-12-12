@@ -2,9 +2,9 @@
   srcname: agent-browser
   binname: agent-browser
   visiblename: agent-browser
-  version: 0.42.0
-  origversion: 0.42.0-1
-  status: outdated
+  version: 0.45.0
+  origversion: 0.45.0-2
+  status: newest
   summary: Headless browser automation CLI for AI agents
   maintainers:
     - anjanaya@aur
@@ -14,8 +14,8 @@
   srcname: agent-browser-bin
   binname: agent-browser-bin
   visiblename: agent-browser-bin
-  version: 0.44.0
-  origversion: 0.44.0-1
+  version: 0.45.0
+  origversion: 0.45.0-1
   status: newest
   summary: Fast browser automation CLI for AI agents (native binary)
   maintainers:
@@ -25,7 +25,7 @@
 - repo: homebrew
   srcname: agent-browser
   visiblename: agent-browser
-  version: 0.44.0
+  version: 0.45.0
   origversion: null
   status: newest
   summary: Browser automation CLI for AI agents
@@ -54,6 +54,18 @@
     - codgician@outlook.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: agent-browser
+  visiblename: agent-browser
+  version: 0.41.1
+  origversion: null
+  status: outdated
+  summary: Headless browser automation CLI for AI agents
+  maintainers:
+    - contact@bgirardeau.me
+    - codgician@outlook.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: agent-browser
   visiblename: agent-browser
@@ -70,7 +82,7 @@
   subrepo: main
   binname: agent-browser
   visiblename: agent-browser
-  version: 0.44.0
+  version: 0.45.0
   origversion: null
   status: newest
   licenses:
