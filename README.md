@@ -33,27 +33,27 @@ Total: **366,125** lines of code across **504** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.45.0` (2026-11-25)
-- **Last commit**: 2026-12-12
+- **Last commit**: 2026-12-14
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 56,204 · **Forks**: 3,922 · **Open issues**: 865 · **Contributors**: 248
+- **Stars**: 56,265 · **Forks**: 3,928 · **Open issues**: 865 · **Contributors**: 248
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 942 · **Open PRs**: 352 · **Closed issues**: 769 · **Open issues**: 96 · **Commits**: 989
+- **Releases**: 124 · **Merged PRs**: 943 · **Open PRs**: 355 · **Closed issues**: 769 · **Open issues**: 96 · **Commits**: 990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 144 | 86 | 45 | 17 | 131 |
-| last60d | 2026-10-14 | 11 | 290 | 182 | 101 | 35 | 280 |
-| 90d | 2026-09-14 | 16 | 321 | 218 | 194 | 52 | 307 |
-| last180d | 2026-06-16 | 39 | 408 | 273 | 291 | 77 | 395 |
-| 360d | 2025-12-18 | 100 | 942 | 350 | 769 | 96 | 987 |
-| last720d | 2024-12-23 | 100 | 942 | 350 | 769 | 96 | 989 |
+| 30d | 2026-11-14 | 2 | 140 | 84 | 45 | 17 | 132 |
+| last60d | 2026-10-15 | 11 | 286 | 185 | 96 | 34 | 281 |
+| 90d | 2026-09-15 | 16 | 322 | 218 | 194 | 50 | 308 |
+| last180d | 2026-06-17 | 38 | 409 | 276 | 291 | 77 | 396 |
+| 360d | 2025-12-19 | 100 | 943 | 353 | 769 | 96 | 988 |
+| last720d | 2024-12-24 | 100 | 943 | 353 | 769 | 96 | 990 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:55:33Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:17:29Z._
