@@ -32,40 +32,40 @@ Total: **366,125** lines of code across **504** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.45.0` (2026-11-25)
+- **Latest**: `v0.45.1` (2026-12-15)
 - **Last commit**: 2026-12-14
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 56,265 · **Forks**: 3,928 · **Open issues**: 865 · **Contributors**: 248
+- **Stars**: 56,338 · **Forks**: 3,938 · **Open issues**: 867 · **Contributors**: 249
 
 ## Totals (cumulative)
 
-- **Releases**: 124 · **Merged PRs**: 943 · **Open PRs**: 355 · **Closed issues**: 769 · **Open issues**: 96 · **Commits**: 990
+- **Releases**: 125 · **Merged PRs**: 943 · **Open PRs**: 360 · **Closed issues**: 771 · **Open issues**: 96 · **Commits**: 990
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 2 | 140 | 84 | 45 | 17 | 132 |
-| last60d | 2026-10-15 | 11 | 286 | 185 | 96 | 34 | 281 |
-| 90d | 2026-09-15 | 16 | 322 | 218 | 194 | 50 | 308 |
-| last180d | 2026-06-17 | 38 | 409 | 276 | 291 | 77 | 396 |
-| 360d | 2025-12-19 | 100 | 943 | 353 | 769 | 96 | 988 |
-| last720d | 2024-12-24 | 100 | 943 | 353 | 769 | 96 | 990 |
+| 30d | 2026-11-15 | 3 | 138 | 83 | 43 | 18 | 132 |
+| last60d | 2026-10-16 | 12 | 282 | 186 | 95 | 33 | 281 |
+| 90d | 2026-09-16 | 17 | 315 | 221 | 193 | 50 | 308 |
+| last180d | 2026-06-18 | 39 | 409 | 280 | 289 | 78 | 396 |
+| 360d | 2025-12-20 | 100 | 943 | 358 | 771 | 96 | 988 |
+| last720d | 2024-12-25 | 100 | 943 | 358 | 771 | 96 | 990 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [agent-browser-darwin-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-darwin-arm64) | 19.2 MiB | `native/darwin/arm64` |
-| [agent-browser-darwin-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-darwin-x64) | 21.1 MiB | `native/darwin/x64` |
-| [agent-browser-linux-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-arm64) | 19.3 MiB | `native/linux/arm64` |
-| [agent-browser-linux-musl-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-musl-arm64) | 19.0 MiB | `native/linux/arm64/musl` |
-| [agent-browser-linux-musl-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-musl-x64) | 21.9 MiB | `other` |
-| [agent-browser-linux-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-linux-x64) | 22.1 MiB | `other` |
-| [agent-browser-win32-x64.exe](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.0/agent-browser-win32-x64.exe) | 21.6 MiB | `native/win/x64` |
+| [agent-browser-darwin-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-darwin-arm64) | 21.4 MiB | `native/darwin/arm64` |
+| [agent-browser-darwin-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-darwin-x64) | 23.7 MiB | `native/darwin/x64` |
+| [agent-browser-linux-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-arm64) | 21.6 MiB | `native/linux/arm64` |
+| [agent-browser-linux-musl-arm64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-musl-arm64) | 21.3 MiB | `native/linux/arm64/musl` |
+| [agent-browser-linux-musl-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-musl-x64) | 24.5 MiB | `other` |
+| [agent-browser-linux-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-x64) | 24.8 MiB | `other` |
+| [agent-browser-win32-x64.exe](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe) | 24.2 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T15:17:29Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:07:13Z._
