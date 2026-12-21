@@ -33,27 +33,27 @@ x install agent-browser
 ## 发布
 
 - **最新版本**: `v0.45.1` (2026-12-15)
-- **最近提交**: 2026-12-20
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 56,571 · **Fork**: 3,963 · **开放 issue**: 876 · **贡献者**: 249
+- **Star**: 56,616 · **Fork**: 3,968 · **开放 issue**: 876 · **贡献者**: 250
 
 ## 累计统计
 
-- **发布数**: 125 · **已合并 PR**: 959 · **开放 PR**: 385 · **已关闭 issue**: 773 · **开放 issue**: 103 · **提交数**: 1006
+- **发布数**: 125 · **已合并 PR**: 960 · **开放 PR**: 386 · **已关闭 issue**: 773 · **开放 issue**: 103 · **提交数**: 1007
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 3 | 125 | 102 | 29 | 24 | 101 |
-| last60d | 2026-10-21 | 12 | 279 | 205 | 89 | 37 | 268 |
-| 90d | 2026-09-21 | 15 | 326 | 236 | 148 | 53 | 321 |
-| last180d | 2026-06-23 | 38 | 419 | 302 | 289 | 84 | 404 |
-| 360d | 2025-12-25 | 100 | 959 | 383 | 773 | 103 | 1004 |
-| last720d | 2024-12-30 | 100 | 959 | 383 | 773 | 103 | 1006 |
+| 30d | 2026-11-21 | 3 | 123 | 103 | 27 | 24 | 102 |
+| last60d | 2026-10-22 | 12 | 279 | 205 | 88 | 36 | 269 |
+| 90d | 2026-09-22 | 15 | 327 | 237 | 146 | 53 | 322 |
+| last180d | 2026-06-24 | 38 | 416 | 303 | 288 | 84 | 405 |
+| 360d | 2025-12-26 | 100 | 960 | 384 | 773 | 103 | 1005 |
+| last720d | 2024-12-31 | 100 | 960 | 384 | 773 | 103 | 1007 |
 
 ## Release 资产
 
@@ -67,15 +67,6 @@ x install agent-browser
 | [agent-browser-linux-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-x64) | 24.8 MiB | `other` |
 | [agent-browser-win32-x64.exe](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe) | 24.2 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/agent-browser) 上共有 **8** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**4** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.45.1` | ✅ latest |
-| Nix unstable | `0.41.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 agent-browser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `agent-browser` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -85,4 +76,4 @@ agent-browser 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/ins
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261220.yml` · 2026-12-20T05:42:04Z._
+_数据快照: `data/card/261221.yml` · 2026-12-21T06:38:40Z._
