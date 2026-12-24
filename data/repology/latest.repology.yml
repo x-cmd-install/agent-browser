@@ -87,3 +87,27 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: agent-browser
+  binname: agent-browser
+  visiblename: agent-browser
+  version: 0.45.1
+  origversion: 0.45.1-1
+  status: newest
+  summary: Headless browser automation CLI for AI agents
+  maintainers:
+    - anjanaya@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: agent-browser-bin
+  binname: agent-browser-bin
+  visiblename: agent-browser-bin
+  version: 0.45.1
+  origversion: 0.45.1-1
+  status: newest
+  summary: Fast browser automation CLI for AI agents (native binary)
+  maintainers:
+    - bhyoo@aur
+  licenses:
+    - Apache-2.0
