@@ -38,22 +38,22 @@ Total: **378,845** lines of code across **511** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 56,845 · **Forks**: 3,924 · **Open issues**: 881 · **Contributors**: 252
+- **Stars**: 56,888 · **Forks**: 3,928 · **Open issues**: 882 · **Contributors**: 252
 
 ## Totals (cumulative)
 
-- **Releases**: 125 · **Merged PRs**: 970 · **Open PRs**: 424 · **Closed issues**: 777 · **Open issues**: 104 · **Commits**: 1017
+- **Releases**: 125 · **Merged PRs**: 970 · **Open PRs**: 429 · **Closed issues**: 777 · **Open issues**: 105 · **Commits**: 1017
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 102 | 126 | 21 | 25 | 112 |
-| last60d | 2026-10-27 | 9 | 273 | 242 | 85 | 37 | 279 |
-| 90d | 2026-09-27 | 15 | 333 | 270 | 140 | 50 | 332 |
-| last180d | 2026-06-29 | 33 | 422 | 340 | 288 | 85 | 415 |
-| 360d | 2025-12-31 | 100 | 970 | 422 | 777 | 104 | 1015 |
-| last720d | 2025-01-05 | 100 | 970 | 422 | 777 | 104 | 1017 |
+| 30d | 2026-11-27 | 1 | 102 | 131 | 18 | 25 | 112 |
+| last60d | 2026-10-28 | 8 | 268 | 246 | 85 | 37 | 279 |
+| 90d | 2026-09-28 | 15 | 331 | 274 | 139 | 51 | 332 |
+| last180d | 2026-06-30 | 33 | 422 | 345 | 286 | 86 | 415 |
+| 360d | 2026-01-01 | 100 | 970 | 427 | 777 | 105 | 1015 |
+| last720d | 2025-01-06 | 100 | 970 | 427 | 777 | 105 | 1017 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:40:52Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:33:13Z._
