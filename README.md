@@ -14,11 +14,11 @@ x install agent-browser
 
 ## Code insight
 
-Total: **378,845** lines of code across **511** files in the top 5 languages.
+Total: **379,152** lines of code across **511** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 271,110 | 5,673 | 20,973 | 179 |
+| Rust | 271,417 | 5,673 | 20,990 | 179 |
 | Json | 50,785 | 0 | 0 | 44 |
 | Yaml | 21,955 | 12 | 2,504 | 8 |
 | Tsx | 16,546 | 1,140 | 1,529 | 135 |
@@ -33,27 +33,27 @@ Total: **378,845** lines of code across **511** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.45.1` (2026-12-15)
-- **Last commit**: 2026-12-26
+- **Last commit**: 2026-12-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 57,061 · **Forks**: 3,945 · **Open issues**: 892 · **Contributors**: 252
+- **Stars**: 57,121 · **Forks**: 3,952 · **Open issues**: 893 · **Contributors**: 252
 
 ## Totals (cumulative)
 
-- **Releases**: 125 · **Merged PRs**: 970 · **Open PRs**: 437 · **Closed issues**: 781 · **Open issues**: 111 · **Commits**: 1017
+- **Releases**: 125 · **Merged PRs**: 974 · **Open PRs**: 440 · **Closed issues**: 781 · **Open issues**: 112 · **Commits**: 1021
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 102 | 132 | 18 | 29 | 87 |
-| last60d | 2026-10-31 | 7 | 232 | 256 | 80 | 42 | 217 |
-| 90d | 2026-10-01 | 15 | 328 | 283 | 137 | 57 | 326 |
-| last180d | 2026-07-03 | 33 | 422 | 354 | 289 | 91 | 415 |
-| 360d | 2026-01-04 | 100 | 970 | 437 | 781 | 111 | 1015 |
-| last720d | 2025-01-09 | 100 | 970 | 437 | 781 | 111 | 1017 |
+| 30d | 2026-12-01 | 1 | 104 | 132 | 16 | 30 | 91 |
+| last60d | 2026-11-01 | 7 | 236 | 260 | 76 | 43 | 221 |
+| 90d | 2026-10-02 | 14 | 332 | 286 | 134 | 58 | 330 |
+| last180d | 2026-07-04 | 33 | 426 | 357 | 286 | 92 | 419 |
+| 360d | 2026-01-05 | 100 | 974 | 440 | 781 | 112 | 1019 |
+| last720d | 2025-01-10 | 100 | 974 | 440 | 781 | 112 | 1021 |
 
 ## Release assets
 
@@ -67,6 +67,15 @@ Total: **378,845** lines of code across **511** files in the top 5 languages.
 | [agent-browser-linux-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-x64) | 24.8 MiB | `other` |
 | [agent-browser-win32-x64.exe](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe) | 24.2 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **10** distros on [repology.org](https://repology.org/project/agent-browser). **6** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.45.1` | ✅ latest |
+| Nix unstable | `0.45.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for agent-browser lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `agent-browser` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -76,4 +85,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:29:26Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:15Z._
