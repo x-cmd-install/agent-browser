@@ -38,22 +38,22 @@ Total: **379,152** lines of code across **511** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 57,121 · **Forks**: 3,952 · **Open issues**: 893 · **Contributors**: 252
+- **Stars**: 57,173 · **Forks**: 3,966 · **Open issues**: 893 · **Contributors**: 252
 
 ## Totals (cumulative)
 
-- **Releases**: 125 · **Merged PRs**: 974 · **Open PRs**: 440 · **Closed issues**: 781 · **Open issues**: 112 · **Commits**: 1021
+- **Releases**: 125 · **Merged PRs**: 974 · **Open PRs**: 401 · **Closed issues**: 788 · **Open issues**: 105 · **Commits**: 1021
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 104 | 132 | 16 | 30 | 91 |
-| last60d | 2026-11-01 | 7 | 236 | 260 | 76 | 43 | 221 |
-| 90d | 2026-10-02 | 14 | 332 | 286 | 134 | 58 | 330 |
-| last180d | 2026-07-04 | 33 | 426 | 357 | 286 | 92 | 419 |
-| 360d | 2026-01-05 | 100 | 974 | 440 | 781 | 112 | 1019 |
-| last720d | 2025-01-10 | 100 | 974 | 440 | 781 | 112 | 1021 |
+| 30d | 2026-12-02 | 1 | 92 | 127 | 15 | 29 | 91 |
+| last60d | 2026-11-02 | 6 | 232 | 242 | 77 | 41 | 221 |
+| 90d | 2026-10-03 | 14 | 331 | 266 | 135 | 55 | 330 |
+| last180d | 2026-07-05 | 33 | 426 | 331 | 291 | 87 | 419 |
+| 360d | 2026-01-06 | 100 | 974 | 401 | 788 | 105 | 1019 |
+| last720d | 2025-01-11 | 100 | 974 | 401 | 788 | 105 | 1021 |
 
 ## Release assets
 
@@ -67,15 +67,6 @@ Total: **379,152** lines of code across **511** files in the top 5 languages.
 | [agent-browser-linux-x64](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-linux-x64) | 24.8 MiB | `other` |
 | [agent-browser-win32-x64.exe](https://github.com/vercel-labs/agent-browser/releases/download/v0.45.1/agent-browser-win32-x64.exe) | 24.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/agent-browser). **6** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.45.1` | ✅ latest |
-| Nix unstable | `0.45.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for agent-browser lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `agent-browser` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -85,4 +76,4 @@ Install metadata for agent-browser lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:21:15Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:02Z._
